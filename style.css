@@ -1,0 +1,1118 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#111;
+
+    color:white;
+
+    overflow-x:hidden;
+
+}
+
+/* Popup */
+
+#welcomePopup{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:#111;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+.popup-box{
+
+    width:400px;
+
+    padding:40px;
+
+    background:#222;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 0 25px #ff4d88;
+
+}
+
+.popup-box h1{
+
+    color:#ff4d88;
+
+    margin-bottom:20px;
+
+}
+
+.popup-box p{
+
+    margin-bottom:30px;
+
+}
+
+#enterBtn{
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#ff4d88;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+#enterBtn:hover{
+
+    background:#ff0066;
+
+}
+
+/* Music */
+
+.music-player{
+
+    position:fixed;
+
+    top:20px;
+
+    right:20px;
+
+}
+
+#musicBtn{
+
+    padding:10px 20px;
+
+    border:none;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+}
+
+/* Main Content */
+
+#mainContent{
+
+    display:none;
+
+    text-align:center;
+
+    padding-top:150px;
+
+}
+
+#mainContent h1{
+
+    color:#ff4d88;
+
+    font-size:60px;
+
+}
+
+#mainContent p{
+
+    margin-top:20px;
+
+    font-size:22px;
+
+}
+/* =========================
+HERO SECTION
+========================= */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:26px;
+
+}
+
+.hero-content{
+
+    max-width:800px;
+
+}
+
+.hero-image{
+
+    width:360px;
+
+    height:360px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:6px solid #ff4d88;
+
+    box-shadow:0 0 30px #ff4d88;
+
+    margin-bottom:30px;
+
+}
+
+.hero h1{
+
+    font-size:60px;
+
+    color:#ff4d88;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    font-size:24px;
+
+    line-height:1.8;
+
+}
+
+/* =========================
+FLOATING HEARTS
+========================= */
+
+#heart-container{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:1;
+
+}
+
+.heart{
+
+    position:absolute;
+
+    bottom:-50px;
+
+    font-size:24px;
+
+    animation:floatHeart linear forwards;
+
+}
+
+@keyframes floatHeart{
+
+    from{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(-110vh);
+
+        opacity:0;
+
+    }
+
+}
+/* =========================
+LOVE COUNTER
+========================= */
+
+.counter-section{
+
+    padding:100px 20px;
+
+    text-align:center;
+
+}
+
+.counter-section h2{
+
+    font-size:45px;
+
+    color:#ff4d88;
+
+    margin-bottom:40px;
+
+}
+
+.counter-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+.time-box{
+
+    width:150px;
+
+    padding:25px;
+
+    background:#222;
+
+    border-radius:20px;
+
+    box-shadow:0 0 20px rgba(255,77,136,.4);
+
+}
+
+.time-box h1{
+
+    font-size:45px;
+
+    color:#ff4d88;
+
+}
+
+.time-box span{
+
+    font-size:20px;
+
+    color:white;
+
+}
+/* =========================
+PHOTO GALLERY
+========================= */
+
+.gallery-section{
+
+    padding:100px 20px;
+
+    text-align:center;
+
+}
+
+.gallery-section h2{
+
+    font-size:45px;
+
+    color:#ff4d88;
+
+    margin-bottom:40px;
+
+}
+
+.gallery-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:25px;
+
+}
+
+.gallery-container img{
+
+    width:420px;
+
+    max-width:90%;
+
+    border-radius:20px;
+
+    border:5px solid #ff4d88;
+
+    box-shadow:0 0 25px rgba(255,77,136,.5);
+
+    transition:opacity .5s ease;
+
+}
+
+.gallery-container button{
+
+    width:60px;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#ff4d88;
+
+    color:white;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+}
+
+.gallery-container button:hover{
+
+    background:#ff0066;
+
+}
+
+#imageCaption{
+
+    margin-top:25px;
+
+    font-size:22px;
+
+    color:#ddd;
+
+}
+/* =========================
+LOVE REASONS
+========================= */
+
+.reasons-section{
+
+    padding:100px 20px;
+
+    text-align:center;
+
+}
+
+.reasons-section h2{
+
+    color:#ff4d88;
+
+    font-size:45px;
+
+    margin-bottom:40px;
+
+}
+
+.reason-box{
+
+    width:70%;
+
+    max-width:700px;
+
+    margin:auto;
+
+    background:#222;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 0 20px rgba(255,77,136,.5);
+
+    transition:.5s;
+
+}
+
+.reason-box h3{
+
+    color:#ff4d88;
+
+    margin-bottom:20px;
+
+    font-size:30px;
+
+}
+
+.reason-box p{
+
+    font-size:22px;
+
+    line-height:1.8;
+
+}
+
+#nextReason{
+
+    margin-top:35px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#ff4d88;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+}
+
+#nextReason:hover{
+
+    background:#ff0066;
+
+}
+/* =========================
+GIFT SURPRISE
+========================= */
+
+.gift-section{
+
+    padding:100px 20px;
+
+    text-align:center;
+
+}
+
+.gift-section h2{
+
+    font-size:45px;
+
+    color:#ff4d88;
+
+    margin-bottom:20px;
+
+}
+
+.gift-section p{
+
+    font-size:22px;
+
+    color:#ddd;
+
+}
+
+#giftBox{
+
+    font-size:120px;
+
+    cursor:pointer;
+
+    margin-top:40px;
+
+    transition:.3s;
+
+    display:inline-block;
+
+}
+
+#giftBox:hover{
+
+    transform:scale(1.15) rotate(8deg);
+
+}
+
+#giftMessage{
+
+    display:none;
+
+    margin-top:40px;
+
+    width:80%;
+
+    max-width:700px;
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+    background:#222;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 0 25px rgba(255,77,136,.5);
+
+    animation:giftFade .8s ease;
+
+}
+
+#giftMessage h2{
+
+    color:#ff4d88;
+
+    margin-bottom:20px;
+
+}
+
+@keyframes giftFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+/* =========================
+ARE YOU ANGRY?
+========================= */
+
+.angry-section{
+
+    padding:100px 20px;
+
+    text-align:center;
+
+    position:relative;
+
+}
+
+.angry-section h2{
+
+    font-size:45px;
+
+    color:#ff4d88;
+
+    margin-bottom:20px;
+
+}
+
+.angry-section p{
+
+    font-size:22px;
+
+    margin-bottom:40px;
+
+}
+
+.angry-buttons{
+
+    position:relative;
+
+    width:100%;
+
+    height:220px;
+
+}
+
+.angry-buttons button{
+
+    padding:16px 35px;
+
+    border:none;
+
+    border-radius:40px;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+}
+
+#yesBtn{
+
+    background:#28a745;
+
+    color:white;
+
+    margin-right:20px;
+
+}
+
+#yesBtn:hover{
+
+    transform:scale(1.08);
+
+}
+
+#noBtn{
+
+    background:#ff4d88;
+
+    color:white;
+
+    position:absolute;
+
+    left:60%;
+
+    top:50px;
+
+    transition:.25s;
+
+}
+
+#forgiveMessage{
+
+    display:none;
+
+    margin-top:40px;
+
+    background:#222;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    max-width:650px;
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+    box-shadow:0 0 20px rgba(255,77,136,.4);
+
+    font-size:24px;
+
+    color:white;
+
+}
+/* =========================
+FINAL PROPOSAL
+========================= */
+
+.proposal-section{
+
+    padding:100px 20px;
+
+    text-align:center;
+
+}
+
+.proposal-section h2{
+
+    color:#ff4d88;
+
+    font-size:45px;
+
+}
+
+.proposal-section h1{
+
+    font-size:55px;
+
+    margin:30px 0;
+
+}
+
+.proposal-section p{
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    max-width:800px;
+
+    margin:auto;
+
+}
+
+.proposal-buttons{
+
+    margin-top:50px;
+
+}
+
+.proposal-buttons button{
+
+    padding:18px 35px;
+
+    margin:15px;
+
+    border:none;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+}
+
+#foreverBtn{
+
+    background:#ff4d88;
+
+    color:white;
+
+}
+
+#hugBtn{
+
+    background:#28a745;
+
+    color:white;
+
+}
+
+#foreverBtn:hover,
+#hugBtn:hover{
+
+    transform:scale(1.08);
+
+}
+
+#proposalMessage{
+
+    display:none;
+
+    margin-top:50px;
+
+    background:#222;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    max-width:700px;
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+    box-shadow:0 0 20px rgba(255,77,136,.4);
+
+}
+
+/* =========================
+FIREWORKS
+========================= */
+
+#fireworksContainer{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:9999;
+
+}
+
+.firework{
+
+    position:absolute;
+
+    font-size:30px;
+
+    animation:explode 2s linear forwards;
+
+}
+
+@keyframes explode{
+
+    0%{
+
+        transform:scale(.5);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:translateY(-250px) scale(2);
+
+        opacity:0;
+
+    }
+
+}
+/* =========================
+LOVE LETTER
+========================= */
+
+.letter-section{
+
+    padding:100px 20px;
+
+    text-align:center;
+
+}
+
+.letter-section h2{
+
+    font-size:45px;
+
+    color:#ff4d88;
+
+    margin-bottom:30px;
+
+}
+
+#openLetter{
+
+    padding:18px 35px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#ff4d88;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+}
+
+#letterPopup{
+
+    display:none;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.8);
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:10000;
+
+}
+
+.letter-box{
+
+    background:white;
+
+    color:#333;
+
+    width:90%;
+
+    max-width:650px;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    position:relative;
+
+    text-align:center;
+
+}
+
+.letter-box h2{
+
+    color:#ff4d88;
+
+    margin-bottom:25px;
+
+}
+
+.letter-box p{
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+#closeLetter{
+
+    position:absolute;
+
+    top:20px;
+
+    right:25px;
+
+    font-size:35px;
+
+    cursor:pointer;
+
+}
+
+/* =========================
+BACK TO TOP
+========================= */
+
+#topBtn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#ff4d88;
+
+    color:white;
+
+    font-size:25px;
+
+    cursor:pointer;
+
+    display:none;
+
+}
+
+/* =========================
+FOOTER
+========================= */
+
+footer{
+
+    background:#1a1a1a;
+
+    padding:50px 20px;
+
+    text-align:center;
+
+    margin-top:100px;
+
+}
+
+footer h2{
+
+    color:#ff4d88;
+
+    margin-bottom:20px;
+
+}
+
+footer p{
+
+    margin:10px 0;
+
+}
+
+/* =========================
+SCROLL ANIMATION
+========================= */
+
+section{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:1s;
+
+}
+
+section.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:20px;
+
+}
+
+.counter-container{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.gallery-container{
+
+flex-direction:column;
+
+}
+
+.gallery-container img{
+
+width:90%;
+
+}
+
+.proposal-section h1{
+
+font-size:35px;
+
+}
+
+.reason-box{
+
+width:90%;
+
+}
+
+}
